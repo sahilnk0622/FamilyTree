@@ -1,0 +1,6 @@
+{
+  "name": "FAMILY TREE – Intelligent Relationship Knowledge Base",
+  "description": "A full-stack Family Relationship Knowledge Base that stores fundamental father_of and mother_of facts and derives parents, siblings, grandparents, grandchildren, aunts, uncles, and cousins through logical inference.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
